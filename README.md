@@ -35,6 +35,10 @@ Hier gibt es zusätzlich eine Etappe mit drei Levels zum Aussuchen.
 | II (S. 52–53) | Im Amphitheater | Dativ, Genitiv, velle | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/d2.html) | [PDF](differenziert2-uebungsheft.pdf) |
 | III (S. 84–85) | Neun Bücher für den König | Perfekt, AcI, Relativsatz | [Start](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova/d3.html) | [PDF](differenziert3-uebungsheft.pdf) |
 
+## Das Spiel dazu
+
+**Janus – Zwei Blicke auf Rom:** sieben Levels, vier Figuren. Das Spiel liegt in einem eigenen Repository: [Spiel starten](https://ulrichschmalz-cloud.github.io/fit-in-prima-nova-spiel/)
+
 ## So lernst du damit
 
 1. Drucke das Übungsheft aus und lege dein Lateinbuch daneben.
